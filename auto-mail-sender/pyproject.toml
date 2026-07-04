@@ -1,0 +1,7 @@
+[project]
+name = "auto-send-mailer"
+version = "0.1.0"
+description = "Simple SMTP email sender service"
+requires-python = ">=3.12"
+
+dependencies = []

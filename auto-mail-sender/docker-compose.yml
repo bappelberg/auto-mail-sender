@@ -1,0 +1,11 @@
+services:
+  auto-mail-sender:
+    build:
+      context: ..
+      dockerfile: auto-mail-sender/Dockerfile
+    environment:
+      PASSWORD: ${APP_PASSWORD}
+      EMAIL: ${EMAIL}
+    volumes:
+      - ../skickat:/app/data/skickat
+      - ../logs:/app/data/logs

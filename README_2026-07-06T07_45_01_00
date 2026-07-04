@@ -1,0 +1,9 @@
+# Kör auto-mail-sender efter att nya användare skapats
+docker compose -f "C:\sokvag\auto-mail-sender\docker-compose.yml" run --rm --build auto-mail-sender
+
+if ($LASTEXITCODE -ne 0) {
+    Write-Error "Auto-mail-sender misslyckades (exit code $LASTEXITCODE)"
+    exit $LASTEXITCODE
+}
+
+Write-Host "Mejl skickades korrekt."
